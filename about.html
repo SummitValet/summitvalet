@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Summit Valet | Utah's Boutique Valet Trash Partner</title>
+<meta name="description" content="Summit Valet is a Utah-based valet trash company built on custom proposals, transparent economics, and zero start-up cost for property managers.">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="logo"><img src="assets/summit-valet-icon.png" alt="Summit Valet" class="logo-icon"></a>
+    <nav>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="consultation.html" class="nav-cta">Schedule a Consultation</a></li>
+      </ul>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero container" style="padding-bottom: 24px;">
+    <span class="eyebrow">About Summit Valet</span>
+    <h1 style="max-width: 20ch;">We Built Summit Valet Around One Idea: Valet Trash Shouldn't Be One-Size-Fits-All</h1>
+  </section>
+
+  <section class="section">
+    <div class="container" style="max-width: 72ch;">
+      <p style="font-size: 1.05rem;">Most valet trash providers hand every property the same flat-rate plan, regardless of layout, unit count, or resident turnover. Summit Valet started from a different premise: every apartment community is different, and the proposal should be too.</p>
+
+      <p style="background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; font-style: italic; color: var(--ink-soft);">
+        [Placeholder — add 2–3 sentences here on your real background and why you started Summit Valet. This is the highest-leverage trust content on the site, since there are no testimonials yet.]
+      </p>
+
+      <div class="value-card" style="margin-top: 40px; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap;">
+        <div>
+          <span class="stat">See it for yourself</span>
+          <h3 style="margin-bottom:4px;">Resident Onboarding Guide</h3>
+          <p style="margin-bottom:0;">The same professional, bilingual-ready guide every property receives — take a look before you decide.</p>
+        </div>
+        <a href="assets/summit-valet-resident-guide.pdf" class="btn btn-secondary" download>Download Sample Guide</a>
+      </div>
+
+      <h2 style="margin-top: 48px;">We Keep Our Model Simple</h2>
+      <ul style="color: var(--ink-soft); padding-left: 20px;">
+        <li style="margin-bottom: 10px;">We supply the bins — you supply nothing upfront.</li>
+        <li style="margin-bottom: 10px;">We build the numbers around your property, not a rate card.</li>
+        <li style="margin-bottom: 10px;">We give your residents a professional, bilingual guide, not a confusing flyer stapled to their door.</li>
+      </ul>
+
+      <div class="cta-band" style="margin-top: 48px; text-align: left; padding: 40px;">
+        <h2 style="font-size: 1.5rem;">"Consultative" isn't a buzzword to us.</h2>
+        <p style="margin-bottom: 0;">It means before we quote you a number, we've actually looked at your property.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="assets/summit-valet-icon.png" alt="Summit Valet" style="height:36px; width:auto; margin-bottom:10px; display:block;">
+        <p>Boutique valet trash service for Utah apartment communities.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+13852416136">(385) 241-6136</a>
+        <a href="mailto:summitvalet.llc@gmail.com">summitvalet.llc@gmail.com</a>
+      </div>
+    </div>
+    <p class="footer-note">© 2026 Summit Valet. Serving Provo, Orem, Lehi, Draper, South Jordan, Sandy, and Salt Lake City.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.getElementById('menu-toggle');
+    var nav = document.getElementById('nav-links');
+    if (btn && nav) {
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+  })();
+</script>
+</body>
+</html>

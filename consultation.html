@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Schedule a Free Consultation | Summit Valet</title>
+<meta name="description" content="Book a free, no-obligation valet trash consultation for your Utah apartment community. See your property's custom proposal.">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="logo"><img src="assets/summit-valet-icon.png" alt="Summit Valet" class="logo-icon"></a>
+    <nav>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="consultation.html" class="nav-cta active">Schedule a Consultation</a></li>
+      </ul>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero container">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow">Schedule a Consultation</span>
+        <h1>Let's Build a Proposal Around Your Property</h1>
+        <p class="lede">This isn't a generic quote request. Tell us a bit about your community, and we'll come back with numbers specific to you.</p>
+
+        <div style="margin-top: 40px;">
+          <span class="eyebrow">What to Expect</span>
+          <ol class="process-list">
+            <li>
+              <div></div>
+              <div>
+                <h3>We respond within 1–2 business days</h3>
+                <p style="font-size:0.85rem; color:var(--olive);">[Confirm your real SLA before publishing]</p>
+              </div>
+            </li>
+            <li>
+              <div></div>
+              <div>
+                <h3>A short call or property walkthrough</h3>
+                <p>We take the time to understand your layout and resident mix.</p>
+              </div>
+            </li>
+            <li>
+              <div></div>
+              <div>
+                <h3>A written proposal with real numbers</h3>
+                <p>No obligation to move forward.</p>
+              </div>
+            </li>
+            <li>
+              <div></div>
+              <div>
+                <h3>End-to-end setup if it's a fit</h3>
+                <p>Including resident onboarding materials, at no start-up cost to you.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="form-card">
+        <h3>Request My Consultation</h3>
+        <p class="form-note">No pressure, no lock-in on the first call. We'd rather build a proposal that actually fits your property than sell you a flat-rate plan that doesn't.</p>
+        <form action="https://formspree.io/f/xdaqovol" method="POST">
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" required>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required>
+          </div>
+          <div class="field">
+            <label for="complex">Complex Name</label>
+            <input type="text" id="complex" name="complex" required>
+          </div>
+          <div class="field">
+            <label for="units">Unit Count</label>
+            <input type="number" id="units" name="units" required>
+          </div>
+          <button type="submit" class="btn btn-primary">Request My Consultation</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col">
+        <img src="assets/summit-valet-icon.png" alt="Summit Valet" style="height:36px; width:auto; margin-bottom:10px; display:block;">
+        <p>Boutique valet trash service for Utah apartment communities.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="faq.html">FAQ</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <a href="tel:+13852416136">(385) 241-6136</a>
+        <a href="mailto:summitvalet.llc@gmail.com">summitvalet.llc@gmail.com</a>
+      </div>
+    </div>
+    <p class="footer-note">© 2026 Summit Valet. Serving Provo, Orem, Lehi, Draper, South Jordan, Sandy, and Salt Lake City.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.getElementById('menu-toggle');
+    var nav = document.getElementById('nav-links');
+    if (btn && nav) {
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Note | Summit Valet</title>
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon-180.png">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="logo"><img src="assets/summit-valet-icon.png" alt="Summit Valet" class="logo-icon"></a>
+    <nav>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="consultation.html" class="nav-cta">Schedule a Consultation</a></li>
+      </ul>
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="section container" style="max-width: 70ch;">
+    <span class="eyebrow">Privacy</span>
+    <h1 style="font-size: 1.8rem;">Privacy Note</h1>
+    <p style="background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; font-size: 0.9rem; color: var(--olive); font-style: italic;">
+      Draft only — this has not been reviewed by a lawyer or checked against Utah-specific requirements (including the Utah Consumer Privacy Act, which may apply depending on data volume and practices). Have this reviewed before publishing.
+    </p>
+    <p>Information submitted through this form (phone, email, complex name, unit count) is used solely to prepare and follow up on your Summit Valet consultation. We do not sell your information to third parties. You may request removal of your information at any time by contacting us at summitvalet.llc@gmail.com.</p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-note">© 2026 Summit Valet.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var btn = document.getElementById('menu-toggle');
+    var nav = document.getElementById('nav-links');
+    if (btn && nav) {
+      btn.addEventListener('click', function () {
+        var open = nav.classList.toggle('open');
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      });
+    }
+  })();
+</script>
+</body>
+</html>
